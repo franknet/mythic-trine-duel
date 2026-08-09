@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e350854e75fd340ba9dabdcfc8343fe7, type: 3}
+  m_Name: StageDatabase
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Data.StageDatabase
+  stages:
+  - {fileID: 11400000, guid: df6f800a8cbec42519a3ddef3056caf0, type: 2}
+  - {fileID: 11400000, guid: 4c2942112905f4d99839ac332ee3de27, type: 2}
+  - {fileID: 11400000, guid: db83b171277f94816af66677f1854209, type: 2}
+  - {fileID: 11400000, guid: 73d500e3bf76e46d3a1095272c248a3d, type: 2}
+  - {fileID: 11400000, guid: f4ab834bedc8240a68aa61ce6c8be234, type: 2}
+  - {fileID: 11400000, guid: df04304d4df0741b98309a56c2e3fdbe, type: 2}
+  - {fileID: 11400000, guid: 6dae3755656634af5bbd25ce8453cbde, type: 2}
+  - {fileID: 11400000, guid: ee0617ae21d2a4565a6348a0b96b7622, type: 2}
+  - {fileID: 11400000, guid: 91272dd54e2f7430c929f7edd5e69c14, type: 2}
+  - {fileID: 11400000, guid: a7339e259297547b9b704ef778028edd, type: 2}

@@ -1,0 +1,223 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fc0dd4268f544958bba558a48967d7b, type: 3}
+  m_Name: LocalizationTable_ptBR
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Localization.LocalizationTable
+  languageCode: pt-BR
+  entries:
+  - key: arcade.cleared
+    value: "Conclu\xEDdo"
+  - key: arcade.dropchance
+    value: 'Chance de drop: {0}%'
+  - key: arcade.god
+    value: Deus
+  - key: arcade.locked
+    value: "Ven\xE7a o est\xE1gio anterior para desbloquear."
+  - key: arcade.nodeck
+    value: Monte um deck de 5 cartas antes de duelar.
+  - key: arcade.play
+    value: Duelar
+  - key: arcade.semigod
+    value: Semi-deus
+  - key: arcade.session
+    value: "Sess\xE3o {0}"
+  - key: arcade.stage
+    value: "Est\xE1gio {0}"
+  - key: arcade.title
+    value: Arcade
+  - key: common.back
+    value: Voltar
+  - key: common.cancel
+    value: Cancelar
+  - key: common.close
+    value: Fechar
+  - key: common.coins
+    value: Moedas
+  - key: common.confirm
+    value: Confirmar
+  - key: common.continue
+    value: Continuar
+  - key: common.loading
+    value: Carregando...
+  - key: common.locked
+    value: Bloqueado
+  - key: common.next
+    value: "Avan\xE7ar"
+  - key: common.xp
+    value: XP
+  - key: deck.active
+    value: Deck ativo
+  - key: deck.collection
+    value: "Cole\xE7\xE3o"
+  - key: deck.count
+    value: '{0}/5 cartas'
+  - key: deck.error.duplicate
+    value: "N\xE3o \xE9 permitido repetir cartas no mesmo deck."
+  - key: deck.error.notowned
+    value: "Voc\xEA ainda n\xE3o possui uma das cartas escolhidas."
+  - key: deck.error.size
+    value: O deck precisa ter exatamente 5 cartas.
+  - key: deck.hint
+    value: "Toque para adicionar ou remover. Segure a carta para v\xEA-la em detalhe."
+  - key: deck.save
+    value: Salvar deck
+  - key: deck.saved
+    value: Deck salvo!
+  - key: deck.setactive
+    value: Usar este deck
+  - key: deck.slot
+    value: Deck {0}
+  - key: deck.title
+    value: Meus Decks
+  - key: duel.combo
+    value: COMBO x{0}!
+  - key: duel.opponent
+    value: Oponente
+  - key: duel.opponentturn
+    value: Turno do oponente
+  - key: duel.same
+    value: SAME!
+  - key: duel.selectcard
+    value: Escolha uma carta
+  - key: duel.selectcell
+    value: Escolha uma casa do tabuleiro
+  - key: duel.surrender
+    value: Desistir
+  - key: duel.training
+    value: Treino
+  - key: duel.you
+    value: "Voc\xEA"
+  - key: duel.yourturn
+    value: Seu turno
+  - key: menu.arcade
+    value: Arcade
+  - key: menu.deck
+    value: Deck
+  - key: menu.shop
+    value: Loja
+  - key: menu.subtitle
+    value: Duelo de cartas das mitologias
+  - key: menu.title
+    value: Mythic Trine Duel
+  - key: menu.training
+    value: Treinamento
+  - key: mythology.egyptian
+    value: "Eg\xEDpcia"
+  - key: mythology.greek
+    value: Grega
+  - key: mythology.norse
+    value: "N\xF3rdica"
+  - key: rarity.epic
+    value: "\xC9pica"
+  - key: rarity.normal
+    value: Normal
+  - key: rarity.rare
+    value: Rara
+  - key: rarity.unique
+    value: "\xDAnica"
+  - key: result.base
+    value: Base
+  - key: result.cardswon
+    value: Cartas capturadas
+  - key: result.coinsgained
+    value: Moedas ganhas
+  - key: result.combobonus
+    value: "B\xF4nus de combo"
+  - key: result.defeat
+    value: Derrota
+  - key: result.draw
+    value: Empate
+  - key: result.drop.none
+    value: Nenhum drop desta vez. Tente novamente!
+  - key: result.drop.title
+    value: Carta conquistada!
+  - key: result.maxcombo
+    value: Maior combo
+  - key: result.nextstage
+    value: "Pr\xF3ximo est\xE1gio desbloqueado!"
+  - key: result.perfect
+    value: PERFEITO!
+  - key: result.perfectbonus
+    value: "Vit\xF3ria perfeita"
+  - key: result.rematch
+    value: Jogar de novo
+  - key: result.victory
+    value: "Vit\xF3ria!"
+  - key: result.xpgained
+    value: XP ganho
+  - key: shop.buy
+    value: Comprar
+  - key: shop.hint
+    value: "Toque numa carta para v\xEA-la em detalhe. \xC9picas e \xDAnicas s\xF3
+      caem no Arcade."
+  - key: shop.locked
+    value: ???
+  - key: shop.nocoins
+    value: Moedas insuficientes.
+  - key: shop.notowned
+    value: "N\xE3o adquirida"
+  - key: shop.owned
+    value: Adquirida
+  - key: shop.purchased
+    value: '{0} adquirida!'
+  - key: shop.title
+    value: Loja
+  - key: training.free
+    value: Duelo livre
+  - key: training.hint
+    value: "No treino n\xE3o h\xE1 recompensa nem consequ\xEAncia."
+  - key: training.title
+    value: Treinamento
+  - key: training.tutorial
+    value: Tutorial guiado
+  - key: training.tutorialdone
+    value: "Tutorial conclu\xEDdo"
+  - key: tutorial.completed
+    value: "Tutorial conclu\xEDdo! Voc\xEA ganhou moedas para come\xE7ar."
+  - key: tutorial.exit
+    value: Sair
+  - key: tutorial.finish
+    value: Concluir
+  - key: tutorial.step1.body
+    value: "Toque numa carta da sua m\xE3o e depois numa casa vazia do tabuleiro
+      para jog\xE1-la."
+  - key: tutorial.step1.title
+    value: Jogando uma carta
+  - key: tutorial.step2.body
+    value: "Cada carta tem 4 valores. Ao encostar numa carta inimiga, o lado que
+      toca \xE9 comparado: valor maior captura a carta."
+  - key: tutorial.step2.title
+    value: "Regra B\xE1sica"
+  - key: tutorial.step3.body
+    value: "Se dois ou mais lados encostarem em cartas inimigas com valores IGUAIS,
+      todas s\xE3o capturadas de uma vez \u2014 e a virada continua em cadeia."
+  - key: tutorial.step3.title
+    value: Regra Same (combo)
+  - key: tutorial.step4.body
+    value: "Quando o tabuleiro enche, vence quem controlar mais cartas. A carta que
+      sobra na sua m\xE3o tamb\xE9m conta."
+  - key: tutorial.step4.title
+    value: "Condi\xE7\xE3o de vit\xF3ria"
+  - key: tutorial.step5.body
+    value: "Ao fim do duelo voc\xEA ganha XP e moedas. Combos maiores rendem b\xF4nus
+      \u2014 vale arriscar jogadas com Same."
+  - key: tutorial.step5.title
+    value: Recompensas
+  - key: tutorial.step6.body
+    value: "No Arcade, o est\xE1gio 9 de cada sess\xE3o \xE9 um semi-deus e o 10
+      \xE9 um deus. Ao venc\xEA-los voc\xEA pode conquistar uma carta exclusiva,
+      que n\xE3o existe na Loja. A chance \xE9 fixa a cada vit\xF3ria \u2014 se n\xE3o
+      cair, \xE9 s\xF3 duelar de novo."
+  - key: tutorial.step6.title
+    value: Cartas de chefe
+  - key: tutorial.title
+    value: Tutorial

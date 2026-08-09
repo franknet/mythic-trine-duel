@@ -1,0 +1,12 @@
+# ninja log v5
+4	414	1785810204360024967	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	626a17189fe1a8a8
+415	621	1785810204549094991	/Users/franklin/Workspace/Unity3d/Mythic Trine Duel/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/h4u3i277/obj/arm64-v8a/libswappywrapper.so	579edf84ad9a8192
+2	2252	1785810206182802266	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	93ee436181505637
+1	2262	1785810206192202384	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	a48eddb94596fdf2
+0	2320	1785810206252661801	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	351cd4e2300af8a8
+2	2346	1785810206275180229	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	93bb8abb1f1139fb
+1	2405	1785810206339510834	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	7ac0ce0e8bae46f3
+3	2583	1785810206517753055	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	49d8bb01c06d197
+2	2934	1785810206869526817	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	3ca98dca0ca1f731
+0	3082	1785810207019020816	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a6637a137aa7ec3d
+3082	3242	1785810207185584598	/Users/franklin/Workspace/Unity3d/Mythic Trine Duel/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/h4u3i277/obj/arm64-v8a/libgame.so	7b926d1b2a84305f

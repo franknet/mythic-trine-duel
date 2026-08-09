@@ -1,0 +1,41 @@
+# Pastas geradas pelo Unity — nunca versionar.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Solução e projetos gerados a partir dos .asmdef
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.vs/
+.vsconfig
+.idea/
+
+# Saída de build
+*.apk
+*.aab
+*.ipa
+*.app
+*.unitypackage
+*.unitypackage.meta
+crashlytics-build.properties
+
+# Artefatos de build que o Unity marca explicitamente como "não distribuir"
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cb92d1b88c2f462e9d4795386d7eace, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Data.GameConfig
+  cardDatabase: {fileID: 11400000, guid: afceb3ad6fcf9443b9b1e5873bf68305, type: 2}
+  stageDatabase: {fileID: 11400000, guid: a1456a88c909e4fe48515277482bf77e, type: 2}
+  localization: {fileID: 11400000, guid: 6949ad67272894840817aaca1f3c3d57, type: 2}
+  normalCardPrice: 150
+  rareCardPrice: 500
+  winBaseXP: 50
+  winBaseCoins: 20
+  lossBaseXP: 15
+  lossBaseCoins: 6
+  comboBonusByCombo:
+  - 0.2
+  - 0.4
+  - 0.75
+  perfectWinBonus: 0.5
+  startingCoins: 300
+  minStartingDeckPower: 80

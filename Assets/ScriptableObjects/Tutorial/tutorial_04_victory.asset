@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d992db2a74ee46ec8eb4001546191d1, type: 3}
+  m_Name: tutorial_04_victory
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Tutorial.TutorialStepData
+  titleKey: tutorial.step4.title
+  bodyKey: tutorial.step4.body
+  playerHand:
+  - {fileID: 11400000, guid: 99c2b9b7cc59c4ed79e40d41311baea1, type: 2}
+  opponentHand: []
+  preplaced:
+  - row: 0
+    col: 0
+    card: {fileID: 11400000, guid: 813d34a053c1748abbca714fa3f57877, type: 2}
+    owner: 1
+  - row: 0
+    col: 1
+    card: {fileID: 11400000, guid: 5e2e1fb8698ab4c879ee78249a4cb4b2, type: 2}
+    owner: 2
+  - row: 0
+    col: 2
+    card: {fileID: 11400000, guid: 2744b90d68cb74192a7234a0f8e8c1f8, type: 2}
+    owner: 1
+  - row: 1
+    col: 0
+    card: {fileID: 11400000, guid: e87b65968b64942009aa39a49b38b404, type: 2}
+    owner: 2
+  - row: 1
+    col: 1
+    card: {fileID: 11400000, guid: b7ede885b3802462a979b2813d9d5bb1, type: 2}
+    owner: 1
+  - row: 1
+    col: 2
+    card: {fileID: 11400000, guid: 046005f46833e45498b20f9585102172, type: 2}
+    owner: 2
+  - row: 2
+    col: 0
+    card: {fileID: 11400000, guid: 2e1562cb95a9442a3b8ca06c77f5a7d0, type: 2}
+    owner: 2
+  - row: 2
+    col: 1
+    card: {fileID: 11400000, guid: c27ded5997a92493caba9728b9c6a938, type: 2}
+    owner: 1
+  waitForPlayerMove: 1
+  requireSpecificCell: 1
+  requiredRow: 2
+  requiredCol: 2
+  showResultDemo: 0
+  demoDropCard: {fileID: 0}

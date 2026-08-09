@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae05a29acb0234972ad5169d0a6b22dd, type: 3}
+  m_Name: egypt_sobek
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Data.CardData
+  cardId: egypt_sobek
+  cardName: Sobek
+  mythology: 2
+  rarity: 1
+  artwork: {fileID: 21300000, guid: 871e6489bc1244e839d673c132533879, type: 3}
+  north: 6
+  south: 5
+  east: 8
+  west: 5
+  summonCost: 0
+  effectDescription: 

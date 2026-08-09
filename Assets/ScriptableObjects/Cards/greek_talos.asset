@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae05a29acb0234972ad5169d0a6b22dd, type: 3}
+  m_Name: greek_talos
+  m_EditorClassIdentifier: MythicTrineDuel.Runtime::MythicTrineDuel.Data.CardData
+  cardId: greek_talos
+  cardName: Talos
+  mythology: 0
+  rarity: 1
+  artwork: {fileID: 21300000, guid: 10b277e7d37874919a72e320aba40f68, type: 3}
+  north: 9
+  south: 3
+  east: 5
+  west: 6
+  summonCost: 0
+  effectDescription: 
